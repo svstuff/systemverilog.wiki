@@ -1,3 +1,3 @@
 # Home
 
-Nothing here yet, see [Status].
+Nothing here yet, see [[Status]].
