@@ -1,5 +1,5 @@
 # Home
 
-<yourkit.com/> generously donated a license for their java profiler. Thanks!
+<http://yourkit.com/> generously donated a license for their java profiler. Thanks!
 
 See [[Status]].
