@@ -1,11 +1,8 @@
 # Build
 
 ```
-./regen.py
 ./gradlew installApp
 ```
-
-TODO: fold the code generation into a gradle task.
 
 You will now have the parser in:
 
@@ -14,11 +11,8 @@ You will now have the parser in:
 Run a test like this:
 
     ./build/install/svparse/bin/svparse regressiontests/simple/project.xml
+    ./build/install/svparse/bin/svparse parsertests/uvm/project.xml
 
-Or like this:
+To run all parser tests:
 
-    ./runtest.py regressiontests/simple
-
-To run all tests:
-
-    ./runtests.py
+    ./parsertests.py
