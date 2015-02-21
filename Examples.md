@@ -12,7 +12,7 @@ nano Makefile
 make
 ```
 
-You should now have an XML file (probably called `stylecheck.xml`) in your current directory (or whatever was the cwd when vcs would normally have been executed by `make`).
+You should now have an XML file (probably called `stylecheck.xml`) in your current directory (or whatever was the cwd when `vcs` would normally have been executed by `make`).
 
 This XML file will look something like this:
 
