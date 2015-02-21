@@ -27,6 +27,8 @@ This XML file will look something like this:
 </project>
 ```
 
+## Running the parser
+
 You can now run the parser thusly (see also [[Build]]):
 
 ```
@@ -34,6 +36,8 @@ cd path/to/parser/clone
 ./gradlew installApp
 ./build/install/svparse/bin/svparse path/to/stylecheck.xml
 ```
+
+## Getting the parsetree
 
 If you want the complete parsetree as XML you can add this feature to the XML before invoking the parser:
 
