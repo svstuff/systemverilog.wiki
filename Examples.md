@@ -50,4 +50,6 @@ If you want the complete parsetree as XML you can add this feature to the XML be
 ./build/install/svparse/bin/svparse path/to/stylecheck.xml
 ```
 
-You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed XML file containing the parsetree.
+You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed XML file containing the parsetree. If you want a properly indented decompressed version you can do this:
+
+    gzip -c -d ./svparsetree.gz | xmllint --format - > svparsetree.xml
