@@ -4,4 +4,46 @@
 
 The input to the parser is an XML file that specifies include paths, defines and source files.
 
-The simplest way to create this is to use `simshim.py` in the `tools` subdirectory.
+The simplest way to create this is to use `simshim.py` in the `tools` subdirectory:
+
+```
+nano Makefile
+# replace vcs for simshim.py in the rule which invokes the simulator
+make
+```
+
+You should now have an XML file (probably called `stylecheck.xml`) in your current directory (or whatever was the cwd when vcs would normally have been executed by `make`).
+
+This XML file will look something like this:
+
+```
+<project>
+  <define><name>MYDEF1</name><value>42</value></define>
+  <define><name>MYDEF2</name><value>123</value></define>
+  <incdir>/path/to/my/sv/includes</incdir>
+  <incdir>/path/to/my/other/sv/includes</incdir>
+  <source>/path/to/my/sources/dut.v</incdir>
+  <source>/path/to/my/sources/tb.sv</incdir>
+</project>
+```
+
+You can now run the parser thusly (see also [[Build]]):
+
+```
+cd path/to/parser/clone
+./gradlew installApp
+./build/install/svparse/bin/svparse path/to/stylecheck.xml
+```
+
+If you want the complete parsetree as XML you can add this feature to the XML before invoking the parser:
+
+```
+<project>
+  <!-- defines, incdirs, sources, etc, same as before -->
+  <feature>serialize_to_xml</feature>
+</project>
+
+./build/install/svparse/bin/svparse path/to/stylecheck.xml
+```
+
+You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed XML file containing the parsetree.
