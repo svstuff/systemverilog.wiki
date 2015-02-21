@@ -16,3 +16,5 @@ Run a test like this:
 To run all parser tests:
 
     ./parsertests.py
+
+See also [[Examples]].
