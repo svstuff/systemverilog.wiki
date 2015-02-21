@@ -53,3 +53,7 @@ If you want the complete parsetree as XML you can add this feature to the XML be
 You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed XML file containing the parsetree. If you want a properly indented decompressed version you can do this:
 
     gzip -c -d ./svparsetree.gz | xmllint --format - > svparsetree.xml
+
+## Complexity info
+
+Similar to the above, you get some complexity info by adding `<feature>complexity</feature>` to the project XML file. It is currently pretty rudimentary (function/task length, statement count), but additional stuff is planned.
