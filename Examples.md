@@ -64,6 +64,8 @@ Similar to the above, you get some complexity info by adding `<feature>complexit
 
 The output is in a yaml file in your cwd. It is trivial to sort this by max nesting level, say, and thus get a list of the N most complex functions/tasks.
 
+Cyclomatic complexity is a planned addition.
+
 ## Begin/end block style
 
 Add `<feature>block_style</feature>` to the project XML file.
