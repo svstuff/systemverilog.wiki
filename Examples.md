@@ -66,7 +66,7 @@ Similar to the above, you get some complexity info by adding `<feature>complexit
 
 Add `<feature>block_style</feature>` to the project XML file.
 
-This will enable a visitor which prints an error to the log for each conditional/loop statement that does not use a `begin/end` block. E.g. the following will be flagged with filename and line number:
+This will enable a visitor which prints an error to the log for each conditional/loop statement that does not use a `begin/end` block. E.g. the following will be flagged with filename and line number (both the `foreach` and the `if`):
 
 ```
   foreach (env[i])
