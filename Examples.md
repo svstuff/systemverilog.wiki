@@ -62,6 +62,8 @@ Similar to the above, you get some complexity info by adding `<feature>complexit
 * total statement count
 * max logical nesting level
 
+The output is in a yaml file in your cwd. It is trivial to sort this by max nesting level, say, and thus get a list of the N most complex functions/tasks.
+
 ## Begin/end block style
 
 Add `<feature>block_style</feature>` to the project XML file.
