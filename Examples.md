@@ -1,6 +1,6 @@
 # Examples for using the parser
 
-[[_TOC_]]
+[_TOC_]
 
 ## Creating the input XML file
 
