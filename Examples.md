@@ -1,7 +1,5 @@
 # Examples for using the parser
 
-[_TOC_]
-
 ## Creating the input XML file
 
 The input to the parser is an XML file that specifies include paths, defines and source files.
@@ -59,3 +57,15 @@ You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed
 ## Complexity info
 
 Similar to the above, you get some complexity info by adding `<feature>complexity</feature>` to the project XML file. It is currently pretty rudimentary (function/task length, statement count), but additional stuff is planned.
+
+## Begin/end block style
+
+Add `<feature>block_style</feature>` to the project XML file.
+
+This will enable a visitor which prints an error to the log for each conditional/loop statement that does not use a `begin/end` block. E.g. the following will be flagged with filename and line number:
+
+```
+  foreach (env[i])
+    if (env[i] == name)
+      return ;
+```
