@@ -1,5 +1,7 @@
 # Examples for using the parser
 
+[[_TOC_]]
+
 ## Creating the input XML file
 
 The input to the parser is an XML file that specifies include paths, defines and source files.
