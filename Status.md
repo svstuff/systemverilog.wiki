@@ -2,8 +2,8 @@
 
 Bad stuff:
 
-* currently very slow (6-7 minutes for a fairly large testbench)
-* uses a lot of memory (6 gigabytes peak usage!)
+* currently somewhat slow (1.5 minutes for a fairly large testbench)
+* uses a lot of memory
 * very likely has (grammar) bugs [0]
 * defers some syntax checking to a parsetree visitor (which doesn't yet exist)
 * no semantic checking yet
