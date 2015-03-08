@@ -70,4 +70,7 @@ This will enable a visitor which prints an error to the log for each conditional
       return ;
 ```
 
-Note that statements expanded from a macro are skipped (for now) to avoid spurious output.
+Limitations:
+
+* statements expanded from a macro are skipped (for now) to avoid spurious output.
+* obviously anything filtered by the preprocessor is not considered (e.g. ifdef's).
