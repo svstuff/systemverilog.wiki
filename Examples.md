@@ -69,3 +69,5 @@ This will enable a visitor which prints an error to the log for each conditional
     if (env[i] == name)
       return ;
 ```
+
+Note that statements expanded from a macro are skipped (for now) to avoid spurious output.
