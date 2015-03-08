@@ -56,7 +56,11 @@ You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed
 
 ## Complexity info
 
-Similar to the above, you get some complexity info by adding `<feature>complexity</feature>` to the project XML file. It is currently pretty rudimentary (function/task length, statement count), but additional stuff is planned.
+Similar to the above, you get some complexity info by adding `<feature>complexity</feature>` to the project XML file. It is currently pretty rudimentary and includes per-task/function stats for:
+
+* raw number of lines (physical LOC)
+* total statement count
+* max logical nesting level
 
 ## Begin/end block style
 
