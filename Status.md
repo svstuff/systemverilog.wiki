@@ -11,7 +11,7 @@ Bad stuff:
 Good stuff:
 
 * successfully parses several large real code bases
-* successfully parses the reference implemenation of UVM
+* successfully parses the reference implementation of UVM
 * includes regression tests
 * can output entire parsetree as compressed XML, thus enabling other tools to be made
 
