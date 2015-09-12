@@ -2,7 +2,7 @@
 
 Bad stuff:
 
-* currently somewhat slow (1.5 minutes for a fairly large testbench)
+* currently somewhat slow (~60 seconds for a fairly large testbench)
 * uses a lot of memory
 * very likely has (grammar) bugs [0]
 * defers some syntax checking to a parsetree visitor (which doesn't yet exist)
