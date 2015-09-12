@@ -37,18 +37,31 @@ cd path/to/parser/clone
 ./build/install/svparse/bin/svparse path/to/stylecheck.xml
 ```
 
-## Getting the parsetree
+## Enable features
 
-If you want the complete parsetree as XML you can add this feature to the XML before invoking the parser:
+The project file created by `simshim.py` will just mirror the command line parameters you provided to the simulator. Using this will just run the parser as a recognizer, i.e. it will just say yay or nay and not really output anything useful (except messages about syntax errors).
+
+The following sections describe some work-in-progress features that must be explicitly enabled. They are enabled by adding an element to the project xml file, or by creating an additional project file and pointing the environment variable `SVPARSE_EXTRA` to this file. Settings in the latter will override the main project file. This is useful since you can recreate the main project file (e.g. in a makefile target) without losing your manual changes.
+
+As an example, you can run with some extra features enabled by copying the below into `svparse_extra.xml` and running as indicated below.
 
 ```
 <project>
-  <!-- defines, incdirs, sources, etc, same as before -->
+  <logLevel>DEBUG</logLevel>
   <feature>serialize_to_xml</feature>
 </project>
-
-./build/install/svparse/bin/svparse path/to/stylecheck.xml
 ```
+
+```
+export SVPARSE_EXTRA=svparse_extra.xml
+./build/install/svparse/bin/svparse path/to/project.xml
+```
+
+## Getting the parsetree
+
+If you want the complete parsetree as XML you can add this feature:
+
+`<feature>serialize_to_xml</feature>`
 
 You will now have a file `svparsetree.gz` in your cwd. This is a gzip compressed XML file containing the parsetree. If you want a properly indented decompressed version you can do this:
 
